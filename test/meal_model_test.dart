@@ -4,7 +4,7 @@ import 'package:mom_receipe/models/meal.dart';
 void main() {
   group('Meal.fromJson', () {
     test('keeps only non-empty ingredients and trims measures', () {
-      mom_receipe = Meal.fromJson({
+      final meal = Meal.fromJson({
         'idMeal': '52772',
         'strMeal': 'Teriyaki Chicken Casserole',
         'strIngredient1': 'soy sauce',
