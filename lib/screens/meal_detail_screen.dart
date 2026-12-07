@@ -194,14 +194,20 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                 ),
               ],
             ),
-            if (meal.youtube.isNotEmpty) ...[
-              const SizedBox(height: 16),
-              FilledButton.tonalIcon(
-                onPressed: () => _openVideo(meal.youtube),
-                icon: const Icon(Icons.play_circle_outline),
-                label: const Text('Watch video tutorial'),
+                    const SizedBox(height: 16),
+            FilledButton.tonalIcon(
+              onPressed: () => _openVideo(
+                meal.youtube.isNotEmpty
+                    ? meal.youtube
+                    : 'https://www.youtube.com/results?search_query=${Uri.encodeQueryComponent('${meal.name} recipe')}',
               ),
-            ],
+              icon: const Icon(Icons.play_circle_outline),
+              label: Text(
+                meal.youtube.isNotEmpty
+                    ? 'Watch video tutorial'
+                    : 'Find video on YouTube',
+              ),
+            ),
             const SizedBox(height: 24),
             Text('Ingredients', style: theme.textTheme.titleLarge),
             const SizedBox(height: 8),
