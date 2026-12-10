@@ -15,17 +15,21 @@ Final project for **Mobile App Design (2026-2)**.
 
 ## Screenshots
 
-| Home | Meal list | Meal detail |
-| --- | --- | --- |
-| ![Home](screenshots/home.png) | ![Meal list](screenshots/list.png) | ![Meal detail](screenshots/detail.png) |
+### Main Screens
 
-| Search | Favorites | Dark mode |
-| --- | --- | --- |
-| ![Search](screenshots/search.png) | ![Favorites](screenshots/favorites.png) | ![Dark mode](screenshots/dark.png) |
+| Home | Meal List | Meal Detail |
+|:---:|:---:|:---:|
+| ![Home](screenshots/home.png) | ![Meal List](screenshots/list.png) | ![Meal Detail](screenshots/detail.png) |
 
-| About |
-| --- |
-| ![About](screenshots/about.png) |
+### Other Screens
+
+| Search | Favorites | Dark Mode |
+|:---:|:---:|:---:|
+| ![Search](screenshots/search.png) | ![Favorites](screenshots/favorites.png) | ![Dark Mode](screenshots/dark.png) |
+
+### About Screen
+
+![About](screenshots/about.png)
 
 ## Features
 
