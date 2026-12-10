@@ -59,6 +59,20 @@ Final project for **Mobile App Design (2026-2)**.
 - `url_launcher` for opening links
 - API: [TheMealDB](https://www.themealdb.com/api.php)
 
+## API endpoints used
+
+All requests go to `https://www.themealdb.com/api/json/v1/1/`
+
+| Purpose | Endpoint |
+| --- | --- |
+| All categories | `categories.php` |
+| Meals in a category | `filter.php?c=Seafood` |
+| Meals from a country | `filter.php?a=Italian` |
+| List of countries | `list.php?a=list` |
+| Full recipe by id | `lookup.php?i=52772` |
+| Search by name | `search.php?s=chicken` |
+| Random meal | `random.php` |
+
 ## Project structure
 
 ```
@@ -77,6 +91,13 @@ test/
 screenshots/            images used in this README
 assets/images/          profile photo
 ```
+## How it works
+
+1. **Models** (`Meal`, `Category`, `Ingredient`) turn the API's JSON into Dart objects. The API gives 20 separate ingredient fields, so the model loops through them and keeps only the filled ones.
+2. **MealApi** is the only file that makes network calls. It adds a 15-second timeout and turns every error into a readable message.
+3. **LoadableView** shows a loading spinner, an error message with a Retry button, or the data. Home and the meal lists use it, and it provides pull-to-refresh.
+4. **FavoritesStorage** keeps favorites in memory and saves them with `shared_preferences`. The heart icons, the Favorites tab and the badge rebuild automatically when it changes.
+5. Category lists only return a meal's name and picture, so the detail screen calls `lookup.php` to get the ingredients and instructions.
 
 ## How to run
 
@@ -96,6 +117,19 @@ assets/images/          profile photo
    ```
 
 An internet connection is required because the recipes come from the API.
+
+## Testing
+
+Unit tests for the `Meal` model are in `test/meal_model_test.dart`. They check:
+- empty ingredients are removed
+- missing fields do not crash the app
+- a meal can be saved to JSON and read back
+
+Run them with:
+
+```
+flutter test
+```
 
 ## Flutter version
 
