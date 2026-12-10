@@ -15,21 +15,20 @@ Final project for **Mobile App Design (2026-2)**.
 
 ## Screenshots
 
-### Main Screens
+### 1. Home Screen
+![Home Screen](screenshots/home.png)
 
-| Home | Meal List | Meal Detail |
-|:---:|:---:|:---:|
-| ![Home](screenshots/home.png) | ![Meal List](screenshots/list.png) | ![Meal Detail](screenshots/detail.png) |
+### 2. Country Selection
+![Country Selection](screenshots/country.png)
 
-### Other Screens
+### 3. Dark Mode
+![Dark Mode](screenshots/dark%20mode.png)
 
-| Search | Favorites | Dark Mode |
-|:---:|:---:|:---:|
-| ![Search](screenshots/search.png) | ![Favorites](screenshots/favorites.png) | ![Dark Mode](screenshots/dark.png) |
+### 4. YouTube Recipe Video
+![YouTube Recipe Video](screenshots/youtube.png)
 
-### About Screen
-
-![About](screenshots/about.png)
+### 5. External Links
+![External Links](screenshots/link.png)
 
 ## Features
 
